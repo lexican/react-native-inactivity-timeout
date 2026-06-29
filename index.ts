@@ -1,0 +1,1 @@
+export { useInactivityTimeout } from './src/useInactivityTimeout';
